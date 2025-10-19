@@ -1,0 +1,11 @@
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',[_c('div',{staticClass:"videoWrapper"},[(_vm.videoSource)?_c('iframe',{attrs:{"type":"text/html","width":"640","height":"360","src":_vm.videoSource,"allowfullscreen":"","webkitallowfullscreen":"","mozallowfullscreen":"","scrolling":"no","frameborder":"0"}}):_vm._e()])])}
+var staticRenderFns = []
+var esExports = { render: render, staticRenderFns: staticRenderFns }
+export default esExports
+
+
+//////////////////
+// WEBPACK FOOTER
+// ./node_modules/vue-loader/lib/template-compiler?{"id":"data-v-752bef37","hasScoped":false,"buble":{"transforms":{}}}!./node_modules/vue-loader/lib/selector.js?type=template&index=0!./js/blots/embed/youtube.vue
+// module id = 426
+// module chunks = 0

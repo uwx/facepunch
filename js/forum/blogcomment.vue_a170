@@ -1,0 +1,11 @@
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{staticClass:"level"},[_c('div',{staticClass:"level-left"},[(!_vm.showLogin)?_c('votes',{attrs:{"data":_vm.votes,"postid":_vm.postid},on:{"voted":function($event){_vm.ConfirmVote( $event )}}}):_vm._e(),_vm._v(" "),(_vm.showLogin)?_c('a',{staticClass:"button is-medium is-primary",attrs:{"href":_vm.loginurl}},[_vm._v("Register/Login to Rate")]):_vm._e()],1),_vm._v(" "),_c('div',{staticClass:"level-right"},[_c('div',[_c('votedropdown',{attrs:{"awards":"1","forumid":_vm.forumid,"postid":_vm.postid,"buttonclass":"button is-medium is-primary","iconclass":"icon"},on:{"voted":function($event){_vm.ConfirmVote( $event )}}}),_vm._v(" "),_c('a',{staticClass:"button is-medium is-primary",attrs:{"href":_vm.link}},[_vm._m(0),_vm._v(" "),_c('span',[_vm._v("\n\t\t\t\t\t\t"+_vm._s(_vm.count)+" comments\n\t\t\t\t\t")])])],1)])])}
+var staticRenderFns = [function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('span',{staticClass:"icon"},[_c('i',{staticClass:"mdi mdi-comment"})])}]
+var esExports = { render: render, staticRenderFns: staticRenderFns }
+export default esExports
+
+
+//////////////////
+// WEBPACK FOOTER
+// ./node_modules/vue-loader/lib/template-compiler?{"id":"data-v-775bada8","hasScoped":false,"buble":{"transforms":{}}}!./node_modules/vue-loader/lib/selector.js?type=template&index=0!./js/forum/blogcomment.vue
+// module id = 280
+// module chunks = 0

@@ -1,0 +1,11 @@
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{class:{'is-disabled': !_vm.canbuy}},[_c('input',{directives:[{name:"model",rawName:"v-model",value:(_vm.name),expression:"name"}],staticClass:"input",attrs:{"placeholder":"New Name","maxlength":"16","type":"text","name":"name"},domProps:{"value":(_vm.name)},on:{"input":function($event){if($event.target.composing){ return; }_vm.name=$event.target.value}}}),_vm._v(" "),(_vm.name.length > 3 && !_vm.IsValid(_vm.name))?_c('div',{staticClass:"notification is-danger"},[_vm._v("Name Is Invalid")]):_vm._e(),_vm._v(" "),_c('div',{class:{'is-disabled': !_vm.IsValid(_vm.name)}},[_vm._t("default")],2)])}
+var staticRenderFns = []
+var esExports = { render: render, staticRenderFns: staticRenderFns }
+export default esExports
+
+
+//////////////////
+// WEBPACK FOOTER
+// ./node_modules/vue-loader/lib/template-compiler?{"id":"data-v-eef46424","hasScoped":false,"buble":{"transforms":{}}}!./node_modules/vue-loader/lib/selector.js?type=template&index=0!./js/coinshop/item_change_username.vue
+// module id = 407
+// module chunks = 0

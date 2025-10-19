@@ -1,0 +1,11 @@
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',[_c('div',{staticClass:"modal-card"},[_c('header',{staticClass:"modal-card-head"},[_c('p',{staticClass:"modal-card-title"},[_vm._v("Ban \""+_vm._s(_vm.username)+"\"")])]),_vm._v(" "),_c('section',{staticClass:"modal-card-body"},[_c('b-field',{attrs:{"label":"Ban Length"}},[_c('b-select',{attrs:{"expanded":"","placeholder":"Select a duration"},model:{value:(_vm.length),callback:function ($$v) {_vm.length=$$v},expression:"length"}},[_c('option',{domProps:{"value":12}},[_vm._v("12 Hours")]),_vm._v(" "),_c('option',{domProps:{"value":24}},[_vm._v("1 Day")]),_vm._v(" "),_c('option',{domProps:{"value":24 * 2}},[_vm._v("2 Days")]),_vm._v(" "),_c('option',{domProps:{"value":24 * 7}},[_vm._v("7 Days")]),_vm._v(" "),_c('option',{domProps:{"value":24 * 30}},[_vm._v("1 Month")]),_vm._v(" "),_c('option',{domProps:{"value":-1}},[_vm._v("Forever")])])],1),_vm._v(" "),_c('b-field',{attrs:{"label":"Ban Reason"}},[_c('b-input',{attrs:{"type":"text"},model:{value:(_vm.reason),callback:function ($$v) {_vm.reason=$$v},expression:"reason"}})],1)],1),_vm._v(" "),_c('footer',{staticClass:"modal-card-foot has-text-right"},[_c('button',{staticClass:"button",attrs:{"type":"button"},on:{"click":function($event){_vm.$parent.close()}}},[_vm._v("Close")]),_vm._v(" "),_c('button',{staticClass:"button is-primary",attrs:{"disabled":_vm.length == 0},on:{"click":function($event){_vm.DoBan()}}},[_vm._v("Ban User")])])])])}
+var staticRenderFns = []
+var esExports = { render: render, staticRenderFns: staticRenderFns }
+export default esExports
+
+
+//////////////////
+// WEBPACK FOOTER
+// ./node_modules/vue-loader/lib/template-compiler?{"id":"data-v-4164cc3f","hasScoped":false,"buble":{"transforms":{}}}!./node_modules/vue-loader/lib/selector.js?type=template&index=0!./js/forum/moderation/banuser.modal.vue
+// module id = 263
+// module chunks = 0

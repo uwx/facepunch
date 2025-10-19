@@ -1,0 +1,11 @@
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',[_c('div',{staticClass:"modal-card"},[_c('header',{staticClass:"modal-card-head"},[_c('p',{staticClass:"modal-card-title"},[_vm._v("Move Thread "+_vm._s(_vm.threadid))])]),_vm._v(" "),_c('section',{staticClass:"modal-card-body"},[_c('forumpicker',{attrs:{"forumid":_vm.forumid,"value":_vm.tartgetforumid,"name":"tartgetforumid"},on:{"update:value":function($event){_vm.tartgetforumid=$event}}})],1),_vm._v(" "),_c('footer',{staticClass:"modal-card-foot has-text-right"},[_c('button',{staticClass:"button",attrs:{"type":"button"},on:{"click":function($event){_vm.$parent.close()}}},[_vm._v("Close")]),_vm._v(" "),_c('button',{staticClass:"button is-primary",attrs:{"disabled":_vm.tartgetforumid == 0},on:{"click":function($event){_vm.DoMove()}}},[_vm._v("Move Thread")])])])])}
+var staticRenderFns = []
+var esExports = { render: render, staticRenderFns: staticRenderFns }
+export default esExports
+
+
+//////////////////
+// WEBPACK FOOTER
+// ./node_modules/vue-loader/lib/template-compiler?{"id":"data-v-54f40034","hasScoped":false,"buble":{"transforms":{}}}!./node_modules/vue-loader/lib/selector.js?type=template&index=0!./js/forum/moderation/movethread.modal.vue
+// module id = 251
+// module chunks = 0

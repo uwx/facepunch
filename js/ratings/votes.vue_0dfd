@@ -1,0 +1,11 @@
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('span',{staticClass:"votes",class:{ detail: _vm.showList }},[_c('span',{staticClass:"votelist"},_vm._l((this.votes),function(vote){return _c('span',{key:vote.ratingid,staticClass:"voteinfo"},[_c('votebutton',{attrs:{"ratingid":vote.ratingid,"postid":_vm.postid},on:{"onclicked":function($event){_vm.OnVoted( $event )}}}),_vm._v(" "),_c('span',{staticClass:"numvotes",on:{"click":function($event){_vm.ToggleList()}}},[_vm._v(_vm._s(vote.votes))]),_vm._v(" "),_c('div',{staticClass:"votedetail"},[(_vm.detail && _vm.detail[vote.ratingid])?_c('div',_vm._l((_vm.detail[vote.ratingid]),function(user){return _c('span',{key:user.UserId,class:user.UserClass},[_c('a',{attrs:{"href":user.Url}},[_vm._v(_vm._s(user.Username))])])})):_vm._e()])],1)}))])}
+var staticRenderFns = []
+var esExports = { render: render, staticRenderFns: staticRenderFns }
+export default esExports
+
+
+//////////////////
+// WEBPACK FOOTER
+// ./node_modules/vue-loader/lib/template-compiler?{"id":"data-v-2d1f780a","hasScoped":false,"buble":{"transforms":{}}}!./node_modules/vue-loader/lib/selector.js?type=template&index=0!./js/ratings/votes.vue
+// module id = 259
+// module chunks = 0

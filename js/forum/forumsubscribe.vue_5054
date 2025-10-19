@@ -1,0 +1,11 @@
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{staticClass:"forumsubscribe"},[_c('div',[_c('b-dropdown',{attrs:{"position":"is-under"}},[_c('button',{staticClass:"button is-primary is-fullwidth",class:_vm.SubscriptionModes[_vm.mode].Class,attrs:{"slot":"trigger"},slot:"trigger"},[_c('span',{staticClass:"icon is-small"},[_c('i',{staticClass:"mdi",class:_vm.SubscriptionModes[_vm.mode].Icon})]),_vm._v(" "),_c('span',{staticClass:"text"},[_vm._v(_vm._s(_vm.SubscriptionModes[_vm.mode].Desc))])]),_vm._v(" "),_vm._l((_vm.SubscriptionModes),function(m){return _c('b-dropdown-item',{key:m,attrs:{"has-link":""}},[_c('a',{class:{active: _vm.mode == m.Index },attrs:{"href":"#"},on:{"click":function($event){$event.preventDefault();_vm.ChangeMode( m.Index, false )}}},[_c('span',{staticClass:"icon is-small"},[_c('i',{staticClass:"mdi",class:m.Icon})]),_vm._v(" "),_c('span',{staticClass:"text"},[_vm._v(_vm._s(m.Desc))])])])})],2)],1)])}
+var staticRenderFns = []
+var esExports = { render: render, staticRenderFns: staticRenderFns }
+export default esExports
+
+
+//////////////////
+// WEBPACK FOOTER
+// ./node_modules/vue-loader/lib/template-compiler?{"id":"data-v-0c84195c","hasScoped":false,"buble":{"transforms":{}}}!./node_modules/vue-loader/lib/selector.js?type=template&index=0!./js/forum/forumsubscribe.vue
+// module id = 282
+// module chunks = 0

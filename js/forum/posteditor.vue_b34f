@@ -1,0 +1,11 @@
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',[_c('quill',{ref:"qed",attrs:{"content":_vm.input,"disabled":_vm.disabled,"extended":_vm.isthread,"storage":_vm.storage},on:{"change":function($event){_vm.onEditorChange($event)},"submit":function($event){_vm.onEditorSubmit()}}})],1)}
+var staticRenderFns = []
+var esExports = { render: render, staticRenderFns: staticRenderFns }
+export default esExports
+
+
+//////////////////
+// WEBPACK FOOTER
+// ./node_modules/vue-loader/lib/template-compiler?{"id":"data-v-79572559","hasScoped":false,"buble":{"transforms":{}}}!./node_modules/vue-loader/lib/selector.js?type=template&index=0!./js/forum/posteditor.vue
+// module id = 286
+// module chunks = 0

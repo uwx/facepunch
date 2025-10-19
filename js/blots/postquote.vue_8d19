@@ -1,0 +1,11 @@
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',[_c('div',{staticClass:"head"},[_c('a',{attrs:{"href":_vm.url}},[_vm._v(_vm._s(_vm.username)+" posted")]),_vm._v(":")]),_vm._v(" "),_c('div',{ref:"content",staticClass:"body"},[_c('expandable',{attrs:{"maxheight":"150"}},[_vm._v(_vm._s(_vm.cleanedText))])],1)])}
+var staticRenderFns = []
+var esExports = { render: render, staticRenderFns: staticRenderFns }
+export default esExports
+
+
+//////////////////
+// WEBPACK FOOTER
+// ./node_modules/vue-loader/lib/template-compiler?{"id":"data-v-13c46232","hasScoped":false,"buble":{"transforms":{}}}!./node_modules/vue-loader/lib/selector.js?type=template&index=0!./js/blots/postquote.vue
+// module id = 412
+// module chunks = 0

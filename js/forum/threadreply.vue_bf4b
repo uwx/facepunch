@@ -1,0 +1,11 @@
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{staticClass:"threadreply postrender"},[_c('form',{ref:"form",attrs:{"method":"post","action":'/f/' + _vm.forumid + '/' + _vm.threadid + '/reply'},on:{"submit":function($event){_vm.OnSubmit()}}},[_c('div',{staticClass:"postinner"},[_c('postuser',{attrs:{"modtools":_vm.modtools,"userid":_vm.userid,"username":_vm.username,"userurl":_vm.userurl,"usersearchurl":_vm.usersearchurl,"userclass":_vm.userclass,"level":_vm.level,"levelclass":_vm.levelclass,"leveltitle":_vm.leveltitle,"avatar":_vm.avatar,"avatarstyle":_vm.avatarstyle,"joindate":_vm.joindate,"posts":_vm.posts,"threads":_vm.threads,"background":_vm.userbackground,"country":_vm.country}}),_vm._v(" "),_c('div',{staticClass:"postcontent"},[_c('div',{staticClass:"postbody"},[_c('posteditor',{ref:"editor",attrs:{"input":_vm.input,"storage":'reply/' + _vm.threadid},on:{"onchanged":function($event){_vm.changed( $event )},"onsubmit":function($event){_vm.SubmitForm()}}}),_vm._v(" "),_c('input',{directives:[{name:"model",rawName:"v-model",value:(_vm.content),expression:"content"}],staticClass:"input",attrs:{"type":"hidden","name":"content"},domProps:{"value":(_vm.content)},on:{"input":function($event){if($event.target.composing){ return; }_vm.content=$event.target.value}}})],1)])],1),_vm._v(" "),_c('div',{staticClass:"actions"},[_c('div',{staticClass:"field has-addons"},[_c('button',{staticClass:"button is-primary",class:{ 'is-loading': _vm.posting },attrs:{"type":"submit","disabled":!_vm.CanPost()}},[_vm._v("Post Reply")]),_vm._v(" "),(!_vm.subscribed)?_c('button',{staticClass:"button is-success",class:{ 'is-loading': _vm.posting },attrs:{"title":"reply and get alerts of new replies","type":"submit","name":"subscribe","value":"1","disabled":!_vm.CanPost()}},[_c('i',{staticClass:"mdi mdi-playlist-plus"})]):_vm._e()])])])])}
+var staticRenderFns = []
+var esExports = { render: render, staticRenderFns: staticRenderFns }
+export default esExports
+
+
+//////////////////
+// WEBPACK FOOTER
+// ./node_modules/vue-loader/lib/template-compiler?{"id":"data-v-98a66678","hasScoped":false,"buble":{"transforms":{}}}!./node_modules/vue-loader/lib/selector.js?type=template&index=0!./js/forum/threadreply.vue
+// module id = 270
+// module chunks = 0

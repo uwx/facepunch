@@ -1,0 +1,11 @@
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('span',{staticClass:"threadsubscribe"},[(_vm.mode == 0)?_c('b-tooltip',{attrs:{"label":"Follow this thread to get alerts when new posts are made"}},[_c('a',{staticClass:"button is-warning is-small",class:{ 'is-loading': _vm.loading },attrs:{"href":""},on:{"click":function($event){$event.preventDefault();_vm.ChangeMode( 1 )}}},[_c('span',[_c('i',{staticClass:"mdi mdi-heart-outline"})]),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.subscribers)+" following")])])]):_vm._e(),_vm._v(" "),(_vm.mode != 0)?_c('b-tooltip',{attrs:{"label":"Unfollowing will mean you won't get alerts when new posts are made"}},[_c('a',{staticClass:"button is-primary is-small",class:{ 'is-loading': _vm.loading },attrs:{"href":""},on:{"click":function($event){$event.preventDefault();_vm.ChangeMode( 0 )}}},[_c('span',[_c('i',{staticClass:"mdi mdi-heart"})]),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.subscribers)+" following")])])]):_vm._e()],1)}
+var staticRenderFns = []
+var esExports = { render: render, staticRenderFns: staticRenderFns }
+export default esExports
+
+
+//////////////////
+// WEBPACK FOOTER
+// ./node_modules/vue-loader/lib/template-compiler?{"id":"data-v-0212dac2","hasScoped":false,"buble":{"transforms":{}}}!./node_modules/vue-loader/lib/selector.js?type=template&index=0!./js/forum/threadsubscribe.vue
+// module id = 274
+// module chunks = 0

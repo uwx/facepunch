@@ -1,0 +1,11 @@
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{staticClass:"postuser",class:{ 'has-background-image': _vm.backgroundImage, 'is-banned': _vm.banned }},[_c('div',{staticClass:"background-image",style:({ 'background-image': _vm.backgroundImage })}),_vm._v(" "),_c('div',{staticClass:"user-card",style:({ 'background-image': _vm.backgroundImage })},[_c('div',{staticClass:"user-card-header",class:_vm.userclass},[_c('div',{staticClass:"inner"},[_c('a',{attrs:{"href":_vm.userurl}},[_vm._v(_vm._s(_vm.username))]),_vm._v(" "),_c('span',{staticClass:"userlevel",class:_vm.levelclass,attrs:{"title":_vm.leveltitle}},[_vm._v(_vm._s(_vm.level))])])]),_vm._v(" "),_c('div',{staticClass:"user-card-toolbar"},[_c('a',{attrs:{"href":""}},[_vm._v("\n\t\t\t\t\t"+_vm._s(_vm.joindate)+"\n\t\t\t\t\t"),_c('strong',[_vm._v("joined")])]),_vm._v(" "),_c('a',{attrs:{"href":_vm.usersearchurl + '?type=Thread'}},[_vm._v("\n\t\t\t\t\t"+_vm._s(_vm.threads)+" "),_c('strong',[_vm._v("threads")])]),_vm._v(" "),_c('a',{attrs:{"href":_vm.usersearchurl + '?type=Reply'}},[_vm._v("\n\t\t\t\t\t"+_vm._s(_vm.posts)+" "),_c('strong',[_vm._v("posts")])]),_vm._v(" "),(_vm.modtools)?_c('a',{attrs:{"href":'/moderate/user/' + _vm.userid + '/'}},[_vm._v("\n\t\t\t\t\tadmin "),_c('strong',[_vm._v("search")])]):_vm._e()])]),_vm._v(" "),_c('div',{staticClass:"posterinfo"},[_c('div',{class:_vm.userclass},[_c('a',{attrs:{"slot":"trigger"},slot:"trigger"},[_vm._v(_vm._s(_vm.username))]),_vm._v(" "),_c('span',{staticClass:"userlevel",class:_vm.levelclass,attrs:{"title":_vm.leveltitle}},[_vm._v(_vm._s(_vm.level))])]),_vm._v(" "),_c('div',{staticClass:"postavatar"},[(_vm.avatar && !_vm.banned)?_c('img',{style:(_vm.avatarstyle),attrs:{"src":_vm.avatar}}):_vm._e(),_vm._v(" "),(_vm.banned)?_c('img',{attrs:{"src":"https://files.facepunch.com/garry/2018/03/27/banned.png"}}):_vm._e()])])])}
+var staticRenderFns = []
+var esExports = { render: render, staticRenderFns: staticRenderFns }
+export default esExports
+
+
+//////////////////
+// WEBPACK FOOTER
+// ./node_modules/vue-loader/lib/template-compiler?{"id":"data-v-4a85d180","hasScoped":false,"buble":{"transforms":{}}}!./node_modules/vue-loader/lib/selector.js?type=template&index=0!./js/forum/postuser.vue
+// module id = 267
+// module chunks = 0

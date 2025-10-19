@@ -1,0 +1,11 @@
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',[_c('div',{class:{'is-disabled': !_vm.canbuy}},[_c('fileupload',{attrs:{"type":"image","maxheight":"512","maxwidth":"512"},on:{"success":_vm.FileUploaded}}),_vm._v(" "),_c('input',{attrs:{"type":"hidden","name":"uploadid"},domProps:{"value":_vm.UploadId}})],1),_vm._v(" "),(_vm.Error)?_c('div',{staticClass:"notification is-danger"},[_vm._v(_vm._s(_vm.Error))]):_vm._e(),_vm._v(" "),_c('div',{class:{'is-disabled': _vm.UploadId == 0}},[_vm._t("default")],2)])}
+var staticRenderFns = []
+var esExports = { render: render, staticRenderFns: staticRenderFns }
+export default esExports
+
+
+//////////////////
+// WEBPACK FOOTER
+// ./node_modules/vue-loader/lib/template-compiler?{"id":"data-v-226520b8","hasScoped":false,"buble":{"transforms":{}}}!./node_modules/vue-loader/lib/selector.js?type=template&index=0!./js/coinshop/item_change_background.vue
+// module id = 405
+// module chunks = 0

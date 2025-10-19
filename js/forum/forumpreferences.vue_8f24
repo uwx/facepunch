@@ -1,0 +1,11 @@
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{staticClass:"forumpreferences"},[_c('b-field',{attrs:{"label":"Subforum Threads"}},[_c('b-select',{attrs:{"size":"is-small","expanded":"","placeholder":"Default"},model:{value:(_vm.subthreads),callback:function ($$v) {_vm.subthreads=$$v},expression:"subthreads"}},[_c('option',{attrs:{"value":"0"}},[_vm._v("Default")]),_vm._v(" "),_c('option',{attrs:{"value":"2"}},[_vm._v("Show")]),_vm._v(" "),_c('option',{attrs:{"value":"1"}},[_vm._v("Hide")])])],1),_vm._v(" "),_c('b-field',{attrs:{"label":"Sort Order"}},[_c('b-select',{attrs:{"size":"is-small","expanded":"","placeholder":"Default"},model:{value:(_vm.sortorder),callback:function ($$v) {_vm.sortorder=$$v},expression:"sortorder"}},[_c('option',{attrs:{"value":"0"}},[_vm._v("Default")]),_vm._v(" "),_c('option',{attrs:{"value":"1"}},[_vm._v("Last Post")]),_vm._v(" "),_c('option',{attrs:{"value":"2"}},[_vm._v("Thread Date")])])],1),_vm._v(" "),_c('b-field',{attrs:{"label":"View Type"}},[_c('b-select',{attrs:{"size":"is-small","expanded":"","placeholder":"Default"},model:{value:(_vm.viewtype),callback:function ($$v) {_vm.viewtype=$$v},expression:"viewtype"}},[_c('option',{attrs:{"value":"0"}},[_vm._v("Default")]),_vm._v(" "),_c('option',{attrs:{"value":"1"}},[_vm._v("Regular")]),_vm._v(" "),_c('option',{attrs:{"value":"2"}},[_vm._v("Gallery")]),_vm._v(" "),_c('option',{attrs:{"value":"3"}},[_vm._v("Blog")])])],1),_vm._v(" "),(_vm.dirty)?_c('div',{staticClass:"has-text-right"},[_c('button',{staticClass:"button is-success is-small",class:{ 'is-loading': _vm.loading },on:{"click":function($event){_vm.SaveChanges()}}},[_vm._m(0),_c('span',[_vm._v("Save")])])]):_vm._e()],1)}
+var staticRenderFns = [function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('span',{staticClass:"icon"},[_c('i',{staticClass:"mdi mdi-content-save"})])}]
+var esExports = { render: render, staticRenderFns: staticRenderFns }
+export default esExports
+
+
+//////////////////
+// WEBPACK FOOTER
+// ./node_modules/vue-loader/lib/template-compiler?{"id":"data-v-20706710","hasScoped":false,"buble":{"transforms":{}}}!./node_modules/vue-loader/lib/selector.js?type=template&index=0!./js/forum/forumpreferences.vue
+// module id = 284
+// module chunks = 0
